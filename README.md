@@ -1,7 +1,7 @@
 <div>
   
   <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=arachnidace&style=round&color=bd281c&label=flames" alt="profile view counter" width="100" align="center">
+  <img src="https://komarev.com/ghpvc/?username=arachnidace&style=round&color=A92C34&label=flames" alt="profile view counter" width="100" align="center">
     
 </div>
 
