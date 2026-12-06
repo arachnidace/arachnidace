@@ -1,19 +1,20 @@
 <div>
   
   <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=arachnidace&style=round&color=bd281c&label=torchflowers" alt="profile view counter" width="100" align="center">
+  <img src="https://komarev.com/ghpvc/?username=arachnidace&style=round&color=bd281c&label=flames" alt="profile view counter" width="100" align="center">
     
 </div>
 
 <div>
   
 <p align="center">
-  <img src="https://cdn.discordapp.com/attachments/1550687316320714842/1568734725911089212/IMG_7034.png?ex=6af0e590&is=6aef9410&hm=fd6f635ca642529f47b349b508c21cc33c981fe404e2bd89b3e9e682a35f6416&" width="250">
+  <img src="https://files.catbox.moe/fzpn1g.png" width="250">
 </p>
 
 <div align="center">
 
-[prnscc](https://pronouns.cc/@arachnidace)⠀⠀⠀⠀<img src="https://i.postimg.cc/1Xwp3mYJ/IMG_2791.gif">⠀⠀⠀[ 新book](https://fraggersinferno.atabook.org/)
+[prnscc](https://pronouns.cc/@arachnidace)⠀⠀⠀⠀<img src="https://i.postimg.cc/1Xwp3mYJ/IMG_2791.gif">⠀⠀⠀
+[ 新book](https://fraggersinferno.atabook.org/)
 
 <div>
 
@@ -22,7 +23,3 @@
 </p>
 
 <div align="center">
-
-$\color{#bd281c}{\text{" oyasumi oyasumi ,⠀✧}}$
-
-$\color{#e1924f}{\text{close your eyes and you ' ll leave this dream !⠀"}}$
